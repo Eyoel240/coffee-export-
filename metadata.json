@@ -1,0 +1,6 @@
+{
+  "name": "Ethiopian Coffee Export",
+  "description": "B2B directory and lead-generation platform connecting verified Ethiopian coffee exporters with international buyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

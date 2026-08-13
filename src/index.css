@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:ital,wght@0,300..800;1,300..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Fraunces', Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  body {
+    background-color: #f2f6ef;
+    color: #1b3316;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-serif {
+    font-family: 'Fraunces', Georgia, serif;
+    font-optical-sizing: auto;
+  }
+
+  h1 {
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  h3 {
+    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Custom design elements matching the organic green pill website theme */
+.eco-card {
+  background-color: #ffffff;
+  border-radius: 28px;
+  border: 1px solid #dce6d2;
+  box-shadow: 0 4px 20px -2px rgba(45, 78, 32, 0.05);
+}
+
+.eco-pill {
+  border-radius: 9999px;
+}
+
+.eco-btn-primary {
+  background-color: #38622b;
+  color: #ffffff;
+  border-radius: 9999px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.eco-btn-primary:hover {
+  background-color: #2b4f21;
+  box-shadow: 0 4px 14px rgba(43, 79, 33, 0.25);
+}
+
+.eco-bg-soft {
+  background-color: #f2f6ef;
+}
+
+.eco-bg-sage {
+  background-color: #e5ede0;
+}
+
+.eco-text-dark {
+  color: #1b3316;
+}
+
+.eco-text-brand {
+  color: #38622b;
+}
